@@ -7,10 +7,7 @@ cask "letitbrew" do
   desc "Menu-bar app that prevents sleep while coding agents work"
   homepage "https://github.com/ruban-24/letitbrew"
 
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
+  deprecate! date: "2026-12-10", because: "is now Snoozy", replacement_cask: "snoozy"
 
   auto_updates true
   depends_on macos: :sonoma

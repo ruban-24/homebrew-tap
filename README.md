@@ -16,19 +16,26 @@ Update it with:
 brew upgrade agex
 ```
 
-## Let It Brew
+## Snoozy
 
-[Let It Brew](https://github.com/ruban-24/letitbrew) is a macOS menu-bar app that
-keeps your Mac awake while coding agents work.
+[Snoozy](https://github.com/ruban-24/snoozy) is a macOS menu-bar robot pet that
+keeps your Mac awake while coding agents work, and lets it sleep when they're
+done.
 
 ```sh
-brew install ruban-24/tap/letitbrew
+brew install --cask ruban-24/tap/snoozy
 ```
 
-This installs the app to `/Applications` and links the `letitbrew` CLI. The app
+This installs the app to `/Applications` and links the `snoozy` command. The app
 updates itself, so `brew upgrade` leaves it alone once it has updated. Before
-`brew uninstall`, open **Settings → About → Uninstall Let It Brew…** so the app can
-remove its background service and agent hooks.
+`brew uninstall --cask snoozy`, open **Settings → About → Uninstall Snoozy…** so
+the app can remove its closed-lid service and agent hooks.
+
+### Let It Brew
+
+Let It Brew is now Snoozy. The `letitbrew` cask is deprecated and points to
+`snoozy`. Uninstall Let It Brew from its **Settings → About** first, then run
+`brew uninstall --cask letitbrew` and install Snoozy.
 
 ## Switchboard
 

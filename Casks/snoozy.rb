@@ -1,6 +1,6 @@
 cask "snoozy" do
   version "2.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "046a2498b80a7d9ceb756f788bd7a72e8a646cfbda5b22a9e1dabde9f9233abe"
 
   url "https://github.com/ruban-24/snoozy/releases/download/v#{version}/Snoozy-#{version}.dmg"
   name "Snoozy"
